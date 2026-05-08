@@ -1,0 +1,8 @@
+8
+Study Algorithms, 3.0, 9
+Do Homework, 4.0, 12
+Watch Lecture, 2.0, 6
+Read Book, 1.0, 3
+Exercise, 2.0, 5
+
+
