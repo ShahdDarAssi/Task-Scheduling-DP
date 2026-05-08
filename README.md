@@ -22,6 +22,12 @@ value
 Subject to:
 total time ≤ 8 hours
 
+Recurrence Relation:
+dp[i][w] = max(
+    dp[i-1][w],
+    value[i] + dp[i-1][w - time[i]]
+)
+
 Example
 Input:
 Study Algorithms (3h, 9)
